@@ -1,4 +1,4 @@
-# Vapi AI Assistant - Thesis Demo Frontend
+# AI Assistant
 
 A production-ready React + Vite + TypeScript web application for demonstrating AI assistant capabilities powered by Vapi. Designed for thesis supervisors and academic reviewers to interact with voice and text-based conversational AI.
 
